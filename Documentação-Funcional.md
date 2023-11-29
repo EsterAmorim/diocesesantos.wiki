@@ -1,14 +1,14 @@
-## 1. Introdução:
+## 1. Introdução
 
 O projeto "Diocese Santos" tem como objetivo fornecer um aplicativo de Geolocalização para a Diocese de Santos. A proposta é oferecer a localização das paróquias em um mapa, juntamente com os horários das missas e celebrações, facilitando a participação dos interessados.
 
-## 2. Descrição Geral do Aplicativo:
+## 2. Descrição Geral do Aplicativo
 
 - **Nome do aplicativo:** Diocese Santos
 - **Plataformas alvo:** Android
 - **Público-alvo:** Turistas e frequentadores da igreja católica
 
-## 3. Requisitos Funcionais:
+## 3. Requisitos Funcionais
 
 #### **RF1: Geolocalização em Tempo Real:**
 O aplicativo deve rastrear a localização em tempo real do usuário usando o GPS do dispositivo.
@@ -31,7 +31,7 @@ Integração com um serviço de mapas (Google Maps ou Mapbox) para exibir mapas 
 #### **RF7: Privacidade e Consentimento:**
 Usuários devem ser informados e dar consentimento para o rastreamento de sua localização em tempo real, seguindo as regulamentações de privacidade.
 
-## 4. Requisitos Não Funcionais:
+## 4. Requisitos Não Funcionais
 
 #### **RNF1: Desempenho:**
 O aplicativo deve responder rapidamente, com um tempo de carregamento máximo de 2 segundos. A precisão da localização em tempo real deve ser de pelo menos 10 metros.
@@ -60,10 +60,10 @@ Código bem documentado e seguindo boas práticas. Facilidade para desenvolvedor
 #### **RNF9: Requisitos Legais e Regulatórios:**
 Cumprimento de todas as leis e regulamentações relacionadas à geolocalização, privacidade e segurança de dados.
 
-## 5. Requisitos de Dados:
+## 5. Requisitos de Dados
 
 Descrição dos dados que o aplicativo irá manipular. API fornecida pela empresa responsável pelo site da Diocese.
 
-## 6. Integrações de Terceiros:
+## 6. Integrações de Terceiros
 
 Descrição das integrações com sistemas externos, APIs ou serviços. Integração com a API da empresa que mantém o site da Diocese, bem como a conexão com a API do Google Maps.
