@@ -1,4 +1,4 @@
-## **Tecnologias e Ferramentas Utilizadas**
+# **Tecnologias e Ferramentas Utilizadas**
 
 ### Linguagens de Programação:
 
@@ -77,9 +77,9 @@ Essas tecnologias e ferramentas foram escolhidas para criar um ambiente de desen
 
 <br><br>
 
-## **Clonando e Configurando o Projeto**
+# **Clonando e Configurando o Projeto**
 
-Se você pretende contribuir ou executar localmente o projeto "Celebrando 100 Anos - Diocese Santos", siga as etapas abaixo para clonar o repositório, configurar um ambiente de desenvolvimento Dart Flutter e adicionar as chaves de API necessárias ao arquivo `.env`.
+Se você pretende contribuir ou executar localmente o projeto "Diocese Santos", siga as etapas abaixo para clonar o repositório, configurar um ambiente de desenvolvimento Dart Flutter e adicionar as chaves de API necessárias ao arquivo `.env`.
 **Clonando e Configurando o Ambiente de Desenvolvimento - Projeto Dart Flutter com Requisições de Maps API e API da Diocese**
 
 **Pré-requisitos:**
@@ -152,7 +152,7 @@ flutter run
 
 O aplicativo será compilado e iniciado no seu ambiente de desenvolvimento.
 
-**Observações:**
+### **Observações:**
 - Certifique-se de que o ambiente Android e iOS esteja configurado corretamente.
 - Se você encontrar problemas com as chaves de API, verifique se os nomes das variáveis no `.env` correspondem aos utilizados no código do projeto.
 - Este guia assume que o Flutter, Dart e os ambientes Android e iOS estão devidamente configurados no seu sistema. Certifique-se de seguir as instruções oficiais do Flutter para configuração específica do seu sistema operacional.
