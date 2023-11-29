@@ -1,4 +1,83 @@
-**Clonando e Configurando o Projeto - Diocese Santos**
+## **Tecnologias e Ferramentas Utilizadas**
+
+### Linguagens de Programação:
+
+1. **Dart:**
+   - Utilizada como linguagem principal para o desenvolvimento de aplicativos Flutter.
+
+2. **Flutter:**
+   - Framework utilizado para a construção da interface do aplicativo, proporcionando uma experiência de desenvolvimento multiplataforma.
+
+3. **C++:**
+   - Linguagem de programação utilizada em determinadas partes do projeto para otimização de desempenho.
+
+4. **CMake:**
+   - Ferramenta de código aberto para gerenciamento do processo de compilação, utilizada para facilitar a compilação de código C++.
+
+5. **Swift:**
+   - Linguagem utilizada para o desenvolvimento de funcionalidades específicas na plataforma iOS.
+
+6. **HTML:**
+   - Utilizado para a criação de páginas web e recursos específicos.
+
+7. **C:**
+   - Linguagem de programação de baixo nível utilizada em partes específicas do projeto.
+
+### APIs e Serviços:
+
+1. **API Google Maps:**
+   - Integrada para fornecer funcionalidades de mapas no aplicativo, com configurações específicas para as plataformas iOS e Android.
+
+2. **API Diocese (Banco de Dados):**
+   - Utilizada para obter informações detalhadas sobre paróquias, horários de missa e outros dados relevantes relacionados à Diocese.
+
+### Ambientes de Desenvolvimento:
+
+1. **Android Studio:**
+   - IDE (Integrated Development Environment) utilizado para o desenvolvimento Android, incluindo a configuração do ambiente Flutter.
+
+2. **Visual Studio Code:**
+   - Editor de código leve e poderoso utilizado para o desenvolvimento Dart e Flutter, com suporte a extensões, incluindo GitLens para uma integração eficiente com o Git.
+
+### Ferramentas de Colaboração e Design:
+
+1. **Postman:**
+   - Ferramenta utilizada para testar e documentar APIs, facilitando o processo de desenvolvimento e integração.
+
+2. **Git, GitHub, GitLens:**
+   - Sistema de controle de versão distribuído (Git) e plataforma de hospedagem de código-fonte (GitHub), combinado com a extensão GitLens para o Visual Studio Code, para facilitar a colaboração e o rastreamento de mudanças.
+
+3. **Java:**
+   - Linguagem de programação utilizada em algumas partes do projeto, oferecendo versatilidade no desenvolvimento.
+
+4. **Figma:**
+   - Ferramenta de design colaborativo utilizada para criar e compartilhar protótipos de interfaces, auxiliando na definição da experiência do usuário.
+
+### Flutter Packages:
+
+1. **cupertino_icons: ^1.0.2:**
+   - Pacote que fornece os ícones de Cupertino, utilizados para seguir as diretrizes de design do iOS.
+
+2. **http: ^1.1.2:**
+   - Pacote para realizar requisições HTTP, essencial para comunicação com APIs.
+
+3. **flutter_config: ^2.0.2:**
+   - Pacote utilizado para acessar configurações definidas no arquivo `.env`.
+
+4. **google_maps_flutter: ^2.5.0:**
+   - Pacote que integra os mapas do Google ao Flutter, essencial para a funcionalidade de localização no aplicativo.
+
+5. **provider: ^6.1.1:**
+   - Pacote utilizado para gerenciamento de estado no Flutter, facilitando a comunicação entre diferentes partes do aplicativo.
+
+6. **geolocator: ^10.1.0:**
+   - Pacote que fornece funcionalidades de geolocalização, essencial para recursos baseados em localização no aplicativo.
+
+Essas tecnologias e ferramentas foram escolhidas para criar um ambiente de desenvolvimento robusto, eficiente e colaborativo para o projeto "Diocese Santos".
+
+<br><br>
+
+## **Clonando e Configurando o Projeto**
 
 Se você pretende contribuir ou executar localmente o projeto "Celebrando 100 Anos - Diocese Santos", siga as etapas abaixo para clonar o repositório, configurar um ambiente de desenvolvimento Dart Flutter e adicionar as chaves de API necessárias ao arquivo `.env`.
 **Clonando e Configurando o Ambiente de Desenvolvimento - Projeto Dart Flutter com Requisições de Maps API e API da Diocese**
