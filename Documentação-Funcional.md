@@ -31,7 +31,7 @@ Integração com um serviço de mapas (Google Maps ou Mapbox) para exibir mapas 
 #### **RF7: Privacidade e Consentimento:**
 Usuários devem ser informados e dar consentimento para o rastreamento de sua localização em tempo real, seguindo as regulamentações de privacidade.
 
-### 4. Requisitos Não Funcionais:
+## 4. Requisitos Não Funcionais:
 
 #### **RNF1: Desempenho:**
 O aplicativo deve responder rapidamente, com um tempo de carregamento máximo de 2 segundos. A precisão da localização em tempo real deve ser de pelo menos 10 metros.
